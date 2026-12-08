@@ -67,6 +67,8 @@ dotnet test ClipNest.sln -c Release
 dotnet run --project src\ClipNest.App\ClipNest.App.csproj -c Release
 ```
 
+GitHub Actions runs steps 2 to 4 on Windows for every push to `main` and every pull request (`.github/workflows/tests.yml`).
+
 After step 3 you can also start the app directly:
 
 ```powershell
